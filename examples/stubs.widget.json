@@ -1,0 +1,18 @@
+{
+  "contractVersion": 1,
+  "appId": "stubs",
+  "widgetId": "annual-progress",
+  "updatedAt": "2026-12-26T12:00:00Z",
+  "expiresAt": "2026-12-27T12:00:00Z",
+  "privacy": "private",
+  "content": {
+    "headline": {
+      "label": "Titles watched this year",
+      "value": "128"
+    },
+    "progress": {
+      "label": "Annual goal",
+      "percent": 64
+    }
+  }
+}

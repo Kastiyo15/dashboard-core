@@ -1,0 +1,34 @@
+[
+  {
+    "contractVersion": 1,
+    "type": "myspace:init",
+    "appId": "stubs",
+    "sessionId": "b59ca2b1-1bd7-4b79-85ba-c80948888d43"
+  },
+  {
+    "contractVersion": 1,
+    "type": "myspace:ready",
+    "appId": "stubs",
+    "sessionId": "b59ca2b1-1bd7-4b79-85ba-c80948888d43"
+  },
+  {
+    "contractVersion": 1,
+    "type": "myspace:widget-changed",
+    "appId": "stubs",
+    "sessionId": "b59ca2b1-1bd7-4b79-85ba-c80948888d43",
+    "widgetId": "annual-progress"
+  },
+  {
+    "contractVersion": 1,
+    "type": "myspace:navigate",
+    "appId": "stubs",
+    "sessionId": "b59ca2b1-1bd7-4b79-85ba-c80948888d43",
+    "routeId": "diary"
+  },
+  {
+    "contractVersion": 1,
+    "type": "myspace:close",
+    "appId": "stubs",
+    "sessionId": "b59ca2b1-1bd7-4b79-85ba-c80948888d43"
+  }
+]

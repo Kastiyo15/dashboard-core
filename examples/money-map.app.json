@@ -1,0 +1,18 @@
+{
+  "contractVersion": 1,
+  "id": "money-map",
+  "name": "Money Map",
+  "description": "Personal finance planner",
+  "version": "0.1.0",
+  "entry": "./",
+  "icon": "wallet",
+  "category": "finance",
+  "accent": "#D4AF67",
+  "capabilities": {
+    "embedded": true,
+    "viewerProtocol": false,
+    "offline": false,
+    "localWidgets": false
+  },
+  "widgets": []
+}
